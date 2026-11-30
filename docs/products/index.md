@@ -124,3 +124,33 @@ disable_tools : true
         </div>
     </div>
 </div>
+
+<div class="card mb-3">
+    <a href="https://wstube2.wsoft.ws/" class="row g-0 text-reset text-decoration-none">
+    <div class="col-md-3 d-flex justify-content-center">
+            <i class="bi bi-music-note-beamed" style="font-size: 700%;"></i>
+    </div>
+    <div class="col-md">
+        <div class="card-body">
+            <h5 class="card-title">WSTube2</h5>
+            <div class="card-text">
+                <p>Discordに投稿されたYouTubeの動画を集め、みんなで同じ動画を楽しめるWebラジオです。</p>
+            </div>
+        </div>
+    </div>
+    </a>
+    <div class="accordion">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="panelsStayOpen-headingWSTube2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseWSTube2" aria-expanded="false" aria-controls="panelsStayOpen-collapseWSTube2">
+                    記事一覧
+                </button>
+            </h2>
+            <div id="panelsStayOpen-collapseWSTube2" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingWSTube2">
+                <div class="accordion-body">
+                    ="products/wstube2"=
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
